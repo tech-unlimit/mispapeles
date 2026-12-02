@@ -143,11 +143,21 @@
 
   // ---------- state ----------
   const state = load();
+  // ?demo=ar|es fills sample data, used only to take store screenshots (nothing is saved).
+  const demo = new URLSearchParams(location.search).get('demo');
+  if (demo) {
+    const d = new Date(Date.now() + 49 * 86400000);
+    Object.assign(state, {
+      lang: demo === 'es' ? 'es' : 'ar', expiry: d.toISOString().slice(0, 10), province: 'Madrid', feeCase: 'renov',
+      checks: { reg2026: { 0: 1, 1: 1, 2: 1, 5: 1 } }, newsSeen: '2000-01-01',
+      letter: 'Por medio de la presente se le notifica un requerimiento para que, en el plazo de diez días hábiles, aporte el certificado de antecedentes penales apostillado. De no hacerlo, se le tendrá por desistido y se procederá al archivo del expediente.',
+    });
+  }
   function load() {
     try { return Object.assign({ lang: 'ar', expiry: '', checks: {}, letter: '', dictTab: 'letter' }, JSON.parse(localStorage.getItem(KEY) || '{}')); }
     catch { return { lang: 'ar', expiry: '', checks: {}, letter: '', dictTab: 'letter' }; }
   }
-  function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
+  function save() { if (!new URLSearchParams(location.search).get('demo')) localStorage.setItem(KEY, JSON.stringify(state)); }
   const L = () => state.lang;
   const S = () => STR[state.lang];
   const tx = (o) => (o ? o[L()] : '');
@@ -404,7 +414,8 @@
   function vMore() {
     const s = S();
     return `<h1>${s.moreTitle}</h1><div class="grid">${MORE.map(([h, i, t, d]) =>
-      `<a class="tile" href="${h}"><span class="ico">${i}</span><b>${s[t]}</b><span class="muted">${s[d]}</span></a>`).join('')}</div>${notice()}`;
+      `<a class="tile" href="${h}"><span class="ico">${i}</span><b>${s[t]}</b><span class="muted">${s[d]}</span></a>`).join('')}</div>${notice()}
+      <p class="muted" style="text-align:center"><a href="https://appsnextgen.com/mispapeles/privacy.html" target="_blank" rel="noopener noreferrer">${L() === 'ar' ? 'سياسة الخصوصية' : 'Política de privacidad'}</a></p>`;
   }
 
   function vForms() {
