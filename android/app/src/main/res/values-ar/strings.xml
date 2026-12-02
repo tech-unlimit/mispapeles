@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">أوراقي</string>
+    <string name="channel_news">الأخبار</string>
+    <string name="channel_news_desc">أخبار الهجرة والتغييرات الرسمية (BOE)</string>
+</resources>

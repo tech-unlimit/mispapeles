@@ -1,0 +1,6 @@
+node_modules/
+news/node_modules/
+*.log
+# Secrets: never commit
+*firebase-adminsdk*.json
+.env

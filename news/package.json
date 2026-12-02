@@ -1,0 +1,8 @@
+{
+  "name": "mispapeles-news",
+  "private": true,
+  "type": "module",
+  "description": "Fetches immigration news for MisPapeles (BOE + Google News), optional AI translation and FCM push.",
+  "scripts": { "news": "node fetch-news.mjs" },
+  "dependencies": { "@anthropic-ai/sdk": "latest" }
+}

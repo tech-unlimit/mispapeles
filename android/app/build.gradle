@@ -1,0 +1,76 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Firebase is switched on as soon as app/google-services.json exists (download it from the Firebase console).
+def hasFirebase = file('google-services.json').exists()
+if (hasFirebase) apply plugin: 'com.google.gms.google-services'
+
+// Release signing reads keystore.properties (created by make-key.bat, never committed or shared).
+def keyProps = new Properties()
+def keyFile = rootProject.file('keystore.properties')
+if (keyFile.exists()) keyFile.withInputStream { keyProps.load(it) }
+
+def appProps = new Properties()
+rootProject.file('app.properties').withInputStream { appProps.load(it) }
+
+android {
+    namespace 'com.mispapeles.app'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId 'com.mispapeles.app'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0.0'
+        buildConfigField 'String', 'NEWS_URL', "\"${appProps.getProperty('newsUrl', '').trim()}\""
+        buildConfigField 'boolean', 'HAS_FIREBASE', "${hasFirebase}"
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    signingConfigs {
+        release {
+            if (keyFile.exists()) {
+                storeFile rootProject.file(keyProps['storeFile'])
+                storePassword keyProps['storePassword']
+                keyAlias keyProps['keyAlias']
+                keyPassword keyProps['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (keyFile.exists()) signingConfig signingConfigs.release
+        }
+    }
+
+    sourceSets {
+        main.assets.srcDirs += layout.buildDirectory.dir('webassets').get().asFile
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation platform('com.google.firebase:firebase-bom:35.2.0')
+    implementation 'com.google.firebase:firebase-messaging'
+}
+
+// Copy the web app into the APK/AAB assets under www/ (news.json is the offline starting copy).
+def copyWeb = tasks.register('copyWeb', Copy) {
+    def web = rootProject.file('..')
+    from(web) {
+        include 'index.html', 'styles.css', 'data.js', 'data-extra.js', 'app.js', 'manifest.webmanifest', 'news.json', 'icons/**'
+    }
+    into layout.buildDirectory.dir('webassets/www')
+}
+tasks.named('preBuild') { dependsOn copyWeb }

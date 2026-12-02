@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413504693049",
+    "project_id": "mispapeles-f3758",
+    "storage_bucket": "mispapeles-f3758.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413504693049:android:beeaca70ba5199b5757ee8",
+        "android_client_info": {
+          "package_name": "com.mispapeles.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrG7yG5VHLDsjbIaB7rWv_-kwcqJR8CS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

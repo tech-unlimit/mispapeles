@@ -1,0 +1,15 @@
+{
+  "name": "أوراقي · MisPapeles",
+  "short_name": "أوراقي",
+  "description": "دليل أوراق الإقامة في إسبانيا بالعربية والإسبانية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#0f5c55",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

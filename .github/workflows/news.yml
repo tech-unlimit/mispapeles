@@ -1,0 +1,40 @@
+# Fetches immigration news every hour and commits news.json (served by GitHub Pages).
+# Secrets (Settings > Secrets and variables > Actions), both optional:
+#   ANTHROPIC_API_KEY    -> translate headlines es <-> ar
+#   FCM_SERVICE_ACCOUNT  -> Firebase service-account JSON, to send push notifications
+name: news
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install
+        run: npm install --prefix news --no-audit --no-fund
+      - name: Fetch news
+        run: node news/fetch-news.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+      - name: Commit news.json
+        run: |
+          git config user.name "mispapeles-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add news.json news/seen.json
+          git diff --cached --quiet || (git commit -m "news: update" && git push)

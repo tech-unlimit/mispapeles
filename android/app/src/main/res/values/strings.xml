@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MisPapeles</string>
+    <string name="channel_news">News</string>
+    <string name="channel_news_desc">Immigration news and official changes (BOE)</string>
+</resources>
