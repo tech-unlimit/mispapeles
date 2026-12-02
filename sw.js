@@ -1,5 +1,5 @@
-const CACHE = 'mispapeles-v4';
-const FILES = ['./', 'index.html', 'styles.css', 'data.js', 'data-extra.js', 'app.js', 'manifest.webmanifest', 'icons/icon.svg'];
+﻿const CACHE = 'mispapeles-v5';
+const FILES = ['./', 'index.html', 'styles.css', 'data.js', 'data-extra.js', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));

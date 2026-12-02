@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Option 2: residence card (TIE-like) with person + location pin -->
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B3A6B"/>
+      <stop offset="1" stop-color="#0E2347"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9EEF7"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg2)"/>
+  <rect x="86" y="146" width="340" height="226" rx="30" fill="url(#card2)" transform="rotate(-8 256 259)"/>
+  <g transform="rotate(-8 256 259)">
+    <rect x="86" y="146" width="340" height="52" rx="26" fill="#F2B233"/>
+    <rect x="86" y="172" width="340" height="26" fill="#F2B233"/>
+    <circle cx="170" cy="270" r="34" fill="#1B3A6B"/>
+    <path d="M118 344c6-34 28-50 52-50s46 16 52 50z" fill="#1B3A6B"/>
+    <rect x="246" y="240" width="140" height="16" rx="8" fill="#B8C4DA"/>
+    <rect x="246" y="276" width="110" height="16" rx="8" fill="#B8C4DA"/>
+    <rect x="246" y="312" width="80" height="16" rx="8" fill="#B8C4DA"/>
+  </g>
+  <path d="M378 312c-30 0-52 22-52 50 0 38 52 84 52 84s52-46 52-84c0-28-22-50-52-50z" fill="#E4572E" stroke="#fff" stroke-width="10"/>
+  <circle cx="378" cy="362" r="17" fill="#fff"/>
+</svg>
