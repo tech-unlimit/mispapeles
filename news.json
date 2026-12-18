@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:13:56.418Z",
+ "updated": "2026-12-18T20:31:59.421Z",
  "items": [
   {
    "id": "gn:إسبانيا تطالب بالتحقيق مع 38 ضابطاً مغربياً بشأن سبتة",
@@ -51,6 +51,15 @@
    "title": "وسط تلويح اليمين المتطرف بـ\"طرد\" المهاجرين.. عدد المغاربة المنخرطين في الضمان الاجتماعي الإسباني يصل إلى 458 ألف مسجِّلا أكبر زيادة سنوية منذ 2017",
    "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNbHgzd09fVXdZY1o4NzM2NFdseHoyQlBqS3lDeXlxNXBQRkYxRUpINXJ5d2pUUFJGU2Qyam41emdObWQ0eUl5ek1abmNsWTllS0VMSDNpSGpFSmY2VEw4c0VnSWpyVm9RbkNFdnZ6SU00OVdLdm5laVNvVlFNQnVZQV9SQk1LNXhtVjhnVmY0SFhERlZYZTNpTG5Rd1RFQmVTcFFWZ2w0WEQzX1BVWTJYODd3S0JZNnFfWlNRY0Y2TFR1TjZMMEFyRVVQUFhldnhmMTFHZnVpS01tS2Zvc29QLUJTMkJrd0xfelhVS2xlbzRXRWd6ZFRpVGlEUGVhaDJLb2FRcW5rOGM3TkdJT1MtZy1KVEdhSUhGY3gtcVRaR0djNk41dkNkSFJzcU1McUx6VERRWjBSN0plczhHZXc?oc=5",
    "date": "2026-12-18T12:02:33.000Z"
+  },
+  {
+   "id": "gn:ley de extranjeria",
+   "kind": "press",
+   "lang": "es",
+   "source": "El Día de la Rioja",
+   "title": "Ley de Extranjería",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05eWtqUDJYSkFrWFMxbXgtaTkyN0oxVE9JZmJ1RXRTa0l2NG84RUFwNkZRcjBlZEFZSzFfdGFrMTVkb3NvUG5yQzZSOVhWVkxPVGZxcHI4cXZMTlRWdFJCNkNQVEpwOVdnTE1lclRYRVFQWWFzcy05Uw?oc=5",
+   "date": "2026-12-18T11:37:22.000Z"
   },
   {
    "id": "gn:como se solicita en madrid el informe de adecuacion de vivienda necesario para procedimientos de extranjeria",
@@ -464,6 +473,15 @@
    "date": "2026-12-16T17:41:58.000Z"
   },
   {
+   "id": "gn:الهجرة في إسبانيا تحت ضغط اليمين فيخو يفتح الباب أمام تبني إعادة الهجرة والمغاربة في دائرة الترقب",
+   "kind": "press",
+   "lang": "ar",
+   "source": "جريدة الساحل بريس",
+   "title": "الهجرة في إسبانيا تحت ضغط اليمين.. فيخو يفتح الباب أمام تبني «إعادة الهجرة» والمغاربة في دائرة الترقب",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNNk5JMU4teWdfTGJORWJDbWwzaXhwenZGbFJFVFlvajNzYU5wNWc1bExWcloxM2hLMkFiSDQ2SkFRMVBMNWRmSFhJV3dGVy1FeUJwOWZobkpQdnh4MGk2ZU5DQkFsS0NBSks4YTh2UDd2ZXdPSjVSN3g5U2VvRzgxSXI2ek1ycFNmOGpWTEhUQlN5REc1ZWlUMElIUmNSbFdhemY0UXE3Yl9iZk9WTlNWSm9abm9YMnRRUWs4V1ZyX3VVTzhLUTdZcWI5Rl92NzlZY0w3cTZiMXh0MVIyT041LWlqT01BWDJWdmZPSkR4eDdUUWhDVEVZS1hXOFR5WE5NSUJfbV9aUU1YbmVLY281VHdKc2phdm9rN0hZRzVSQ0RfQkxBeVIzUnZERkQ5b2ROSGNPNmpEamtFVE1p?oc=5",
+   "date": "2026-12-16T15:28:37.000Z"
+  },
+  {
    "id": "gn:إسبانيا تحصل على تمويل أوروبي ضخم لمواجهة تدفقات المهاجرين",
    "kind": "press",
    "lang": "ar",
@@ -741,27 +759,6 @@
    "title": "Los extranjeros con residencia crecen un 10% hasta 8,2 millones, más de la mitad extracomunitarios, que suben un 22,3%",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSjhMV2FrYzh3cmRSR2JNaFJLOVEtQ3A1dGNjNUtpbW9PYUtBZUh3TjZhR25BaDVlNVBlRVl4RGxRZkZ4UHNzNnhTa3VCb3dfY1BtbHQzYUM1anNNb2hYOXN4X1lhS3RuaXZGSGJoeVhWMmdXcnYxWmRzcGZwZkVsREYwMTFsRnczdHdlbkNvaFNpcV9IU2V0cU9MajVVZ3pUa2QxdnFocTltd2J0TnhhSC0yZHlqVG9hYVNsUE16RnIxZHB1TWxndHdKTnlodjV5c2lXTl90Y2ltM1BUMGNiSUtRYzFKcWdmOEs5TA?oc=5",
    "date": "2026-12-15T09:15:49.000Z"
-  },
-  {
-   "id": "gn:وسط ترقب مليون مغربي خلافات بين الحزب الشعبي و فوكس بشأن ترحيل المهاجرين والمساعدات الاجتماعية خلال مفاوضات تشكيل الحكو",
-   "kind": "press",
-   "lang": "ar",
-   "source": "الصحيفة",
-   "title": "وسط ترقب مليون مغربي.. خلافات بين الحزب الشعبي و\"فوكس\" بشأن ترحيل المهاجرين والمساعدات الاجتماعية خلال مفاوضات تشكيل الحكومة الإسبانية",
-   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOVmRnV0wwSldObnhGZDIxZmZIU3ZPUXVLQlpFSFNwclhEd1paM2tqRDdGdm1CN2liRDJrUGczTXQ1eTVENlYxbC1FaFd5NXpkc3pzQ1ZJNGdEQnBoS0ZKdHQtdG1GNTBvQkxmTjAyd3JTcVVJZ2RiZUFERERZTHNEcjlyLXhWakZHcU9tNHZpUllNcjVGcDl6eXZqOXV6SHkzLXNpa1VPSnYwNER3d0JidkExX01tUHZHcl93anNBZVRJbU9YZ0RCLU1ENHhfTHlWSldJOEJ3LVFFMkV2S3ZYb0Z1dEJoaGZ1WkRwVkFjb0NLMlVMQTFyVkVGeWs4OXpyQVplZWJ4OVlhbXhzc2pzTnd4NHo0U0V5V1Y5REl3TVBSQ3RrTzQ4NWY3Y296c0VpOHZOa0U2R3pLQzlKek1v?oc=5",
-   "date": "2026-12-15T09:01:35.000Z"
-  },
-  {
-   "id": "gn:el icam y los consulados de la ue estrechan su colaboracion para reforzar la asistencia juridica a ciudadanos extranjero",
-   "kind": "press",
-   "lang": "es",
-   "source": "ICAM - Ilustre Colegio de la Abogacía de Madrid",
-   "title": "El ICAM y los consulados de la UE estrechan su colaboración para reforzar la asistencia jurídica a ciudadanos extranjeros - ICAM - Ilustre Colegio de la Abogacía de Madrid",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcjJpVURNWnVuTGhkcVQ3ZlhyQVQ1amN0dVJrNVJkRFhaSzloUkoydlU1dkVMQ1FlTzZLTDE4MVNvdWF0ZmdoYkRLRjViUzkyaGIxX3Y2TTBBbE01X3Rma2dxeDZMVXkxeEdGUGxQZHhwY19zbGY2Rml6VWVpdkF0dElTcC1GeTFiS3FCU2dDY2t0X3pkVnF1VHZHQ2pvTGRWOXlLVWk4TkpLa0J2T3JETGpORFl3VGVLXzU2d180VTRtX19LX0lSdjNRazV5dVRUUFpjbjV2Tlo5Zw?oc=5",
-   "date": "2026-12-15T08:45:58.000Z",
-   "prov": [
-    "madrid"
-   ]
   }
  ]
 }
