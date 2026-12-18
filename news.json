@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-18T02:17:22.373Z",
+ "updated": "2026-12-18T09:31:16.374Z",
  "items": [
+  {
+   "id": "boe:BOE-A-2026-26530",
+   "kind": "boe",
+   "lang": "es",
+   "source": "BOE",
+   "title": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de la Sala de Gobierno de la Audiencia Nacional de 26 de octubre de 2026, en relación con el Acuerdo gubernativo del Presidente de la Sala de lo Contencioso-Administrativo de 21 de octubre de 2026, sobre la modificación del reparto vigente en dicha Sala respecto de las medidas cautelares referidas a materia de protección internacional.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26530",
+   "date": "2026-12-18T08:00:00Z"
+  },
+  {
+   "id": "gn:las propuestas ignoradas de la abogacia catalana ante el colapso de las citas de extranjeria",
+   "kind": "press",
+   "lang": "es",
+   "source": "Crónica Global",
+   "title": "Las propuestas ignoradas de la abogacía catalana ante el colapso de las citas de Extranjería",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdHE4WkVKNkRGeVBDQks3QzQ5TDZVeWxUZnpuVkVUb2F1QkplX3ZIUV83YWM0VnlmXzgwVDdtNG4yM2lhQXpWZ2FXRzR0WlljVFhzTDhlRW5pWW9CUDNORVBVUGQyMUlxbHZORWhjOVYxLXJkV0xjanJsV053X1YtaXhOZWtPdF9URU43X0NWZkhNdkYyTER4dmJTOTN6ZnJHbGo1aDVQcDNZT21wejhtYUxLX3BTaE1zcnlMSHhILWFEaEpuVHB4a2RNM2hLU3Jj0gHWAUFVX3lxTE9oT2FKZFBXWVBVcUtGQVQzUFBQbVJVRmtDS0g0aHE5OUFsdWpaRDZPYjFFRUJTc1VvdjdqQ2czUE9vajRremxiWjdMTFBlR1JMV3dqXzQ1VHowWW5STW9fLWc4dFk3Z3lDU2g0U3FiUEZMd0lLRVFlczlYNzAzeXFBbUlwdDc4NjFnSE1Pcncwd29rRGNPcnZQZzV3aERPaXhkRXJaQ09PeVFHWFBoaElBS1YzRjIxaV9oSnc0bUxKVDdwQkZvMGpyLU9vYzF5NWU4aGNRTnc?oc=5",
+   "date": "2026-12-18T05:00:00.000Z"
+  },
+  {
+   "id": "gn:investigan la venta de citas de huellas para migrantes en malaga si pagan 70 euros la tienen en 3 dias",
+   "kind": "press",
+   "lang": "es",
+   "source": "Diario Sur",
+   "title": "Investigan la venta de citas de huellas para migrantes en Málaga: «Si pagan 70 euros, la tienen en 3 días»",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR3FvS29oMllZWlBEYXMwOVhoNUp1MzJKMHpnZHhQeWgzZWx1akZTb0FNMi0waTRjSkNLalpfSTBMajc1SEh3NEhrVUpYQlJmVjZJNVpIREcweVdURjhNOFo3OW5MZlpST0Rsa0JLaXFuM05NeklzSjg3OG05TmgyT05XTnM4dXZMNU9XZTJ3SmwwWEMzN0tnUXN4QzdZOFRtdVBHcTBBalAxTHM2UlHSAbMBQVVfeXFMT0VWMUJLNHZsRk54cjRKbEdrbzFQbXJfSTg0ZEZzS2l0eHdZN3NraU1pbFphUERPaVg0MUd3NmdadGJhUTNhdjdia3BqVldlWU5rWVRUTDloWUc4MG5tQlVlNlc0SS0yZFQ1VnMycVFoUEpGTzdpd0RXSWVGVGRGcXZVd0VDVXMtMl9FVVFEVkNwOXZOcjRGTEVqcnZJbDl2cEVsRHBSelRFYjdCTE5scXlqMEE?oc=5",
+   "date": "2026-12-18T04:45:17.000Z",
+   "prov": [
+    "malaga"
+   ]
+  },
+  {
+   "id": "gn:ciudad real duplica el empleo a extranjeros y acelera en la regularizacion",
+   "kind": "press",
+   "lang": "es",
+   "source": "La Tribuna de Ciudad Real",
+   "title": "Ciudad Real duplica el empleo a extranjeros y acelera en la regularización",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN3VXamxiakc5dXJLQ05GN2ZCQURzeTk2UnNjSERnT2RqTUxwQkdYMjE1MjlXWUsySHRaSkhaLUNKbFlrZzM0cE1fMHBNbkJpb0R1UmNUWkZGTXN4YjF4RDhsck1wMWQzTlNOMWdLNldaUkZva25HSERybXNEYTdVUlFqSXVkT0RXdUV5SUVZMjJZNGZ0OTE0Y2RsRVRmdUFTZXlPdWQ4dGpvZzN5M0hMbnZ5anBqVGxKa2F0WVlNcm0xYXN0LWRoZ2IyQ2tOSG5FN1dKWnYyRElwZGRpN2FWcEQ4ejVYdw?oc=5",
+   "date": "2026-12-18T04:00:00.000Z",
+   "prov": [
+    "ciudad_real"
+   ]
+  },
+  {
+   "id": "gn:la regularizacion de extranjeros suma 17 000 afiliados a la seguridad social en baleares",
+   "kind": "press",
+   "lang": "es",
+   "source": "Ultima Hora",
+   "title": "La regularización de extranjeros suma 17.000 afiliados a la Seguridad Social en Baleares",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOVd0UHNVMmpNb21EdHFhcFFISy1WZDVKZ0dEQnNCcDdCN3k3RTFRSy1CbVdTdVN3YVRrZWdoYlRaa3BENlpsYmFNT2NwT2xfMW92SDhhenYwQWI2cmRQcWh6VkM0WmJDTTVYSm5UOGhzWm4tNUVlS3ZlSGZmRHRybFNoZ3k4RnhpVTJuekM2eGZrVjc2dHdNVEJHMkF6UlZ4YVVPUENlWENNT1NtWEkwZ3lYM21KNDJreUMteU01VFVzOGtSYkJJdWh0TGRLSS1GYzhURg?oc=5",
+   "date": "2026-12-18T03:47:04.000Z"
+  },
   {
    "id": "gn:casi 100 profesionales se forman en madrid para mejorar la atencion a mujeres extranjeras victimas de violencia de gener",
    "kind": "press",
@@ -50,6 +101,15 @@
    "date": "2026-12-17T16:35:23.000Z"
   },
   {
+   "id": "gn:معهد كورديناداس الاسباني لا غنى لاسبانيا عن المغرب وفرنسا والولايات المتحدة لاستباق التهديد الجهادي",
+   "kind": "press",
+   "lang": "ar",
+   "source": "https://inews.ma/",
+   "title": "معهد كورديناداس الاسباني: لا غنى لاسبانيا عن المغرب وفرنسا والولايات المتحدة لاستباق التهديد الجهادي",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9aUFhyTHlKYVdHNDFPZURjUTI3djkyeFZ2QzROelJoMmVFMWcxMlE1cE5kbm9ycm1tR2xpVGM0aWp4QWc?oc=5",
+   "date": "2026-12-17T16:27:39.000Z"
+  },
+  {
    "id": "gn:hasta 400 euros por una cita para obtener el nie el negocio paralelo por la falta de turnos",
    "kind": "press",
    "lang": "es",
@@ -93,6 +153,15 @@
    "title": "El Gobierno de Sánchez regulariza a 116.000 inmigrantes en Andalucía: la mayoría marroquíes y colombianos",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPME4wNTRNZUd1VnFVZmJHQkM5aGVkclNzSnJwZm1KT1pOdHZTNWhsb01YZGNBbldDeUxmbV9VUmlOVGdjQmRSMHVFa29GbDUydGw3WXRGaU1CUHFhdnhISzBlaXhIaUtqYjhjbkpuYXVmSDdpVndxY1NmcUU4U3JjYkIycFEtNDBxZlo3cklxdzhmSWtYdHBkcnBFWXpHTjFGcVdHSnk3Mi1wRkNkLTVoVXd6bVRESnp2VHhxV0ttaUpBY2FxZkVSb3B3WkEtU0pNemMtSVpB0gHbAUFVX3lxTFBjemJRRWtfYzZzcG1jOHV6UHVvRDNLUlpCS2pNaDRjX3hESUF4NFo5ZDhvSUpDX0RSdlhrakhxbVI3bkNXYmdKYlVXTnUyd3YxMlBzc0gxVXc5cUxiS3NfQ1FnUGtPamVPQlFrUFpYQXVlLVRadXNGdnNMWk9kYmQxYnF5TnhjcHI2MkdxbElhRkExREFzblRnaW5MZ01SRHRJR002UUg5NzFuVEVUVlZUQks0TThqQTE5SU9femlaOWJiaGVOV0x2RUJFbjFpZFUxU2ZkaWVjdW5OYw?oc=5",
    "date": "2026-12-17T15:22:03.000Z"
+  },
+  {
+   "id": "gn:إسبانيا توقف شخصين يشتبه في استغلالهما مهاجرين في سبتة",
+   "kind": "press",
+   "lang": "ar",
+   "source": "الشرق الأوسط",
+   "title": "إسبانيا توقف شخصين يشتبه في استغلالهما مهاجرين في سبتة",
+   "url": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxQWV9ucFUyV2FXZnFPUldSSFVqSjgtM3VZWG5FcWR2a1V3X3BGNWh5MDVDODNtVkpyQnl2RXV2VW1pVkJzZFFHQTI4a0FralhLNVpOWTZOd2x3QnRURTFxVjZqaHV1Q1dsU0Q1b01makt4ekFUU1htLVNLcVlkSTc1QVdkaTlVeGl1VU5ZSE51dGVDVXF1bzNkT2FJYVR4SEZ0dm9fVVUyNFRJYmJyaml5OWdvcEF0NWZTWDJLZ1JCaVBrTm5EZXpPQWszcDhXc3dkdkRtTGZTTEFCMjgtN0VON3hjaWxXRVR5Nld1bFdLd2c0ZUtXal9fWlV6RG4yNFhMcENpN200VTdvRkJBWnNJLUotdHhSbDN0NTl6TDl6MHVQT255SmNaODMzbFV5YXo1WV9lcXRUY00zemNaRWdDcDRPT0Q3ZFd4VHdMNmpyWDNaZFNXaXAwR2F3WXp4c2c0TkwyZzVGQTZ4cmgyZUZrb204MUlZNjRiOTVoR29aamE4amhVZkxZdEdod25ZZGdFVGE3M3ktX0VtMnl6bTFtdW4xOG9mWk1GRU53SVp5YkQwS2Y0aDZWLWNWTEZEcDBnenlZNHNrNERzdEVNWFZHaHJoTWFFTEdIalB1dUVEQzlXb3VqV21nS3B1TUlOUXk1NXowS3dDb0RSS0lFUHNvNXpQbkhqYVVsYjdaeEhrc0tzTF81ODNYa2lvNzNnLW1ENXdGclZQWGtkZGtYT2xUb2x1TzFCaTNkVWhydXhjUzMyVUppU3dqX3VMZHBfSXgzOGpPVGYyWmYyUDMxNUduSFQxTjlYU0V5aGNEQmgyYkNMOVBTZVRzRA?oc=5",
+   "date": "2026-12-17T13:48:26.000Z"
   },
   {
    "id": "gn:إسبانيا تنفي وجود دليل على أن المغرب دبَّر لعبور المهاجرين إلى سبتة",
@@ -294,6 +363,15 @@
    "title": "سبتة.. الشرطة الإسبانية تنقل عشرات المهاجرين للتحقق من هوياتهم تمهيدا لإعادتهم إلى المغرب",
    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQZjNJNnRKSHAwcEtkc3BQY0E5QVgtRHU3X3FaWnNFSElLb0JGSWcwNktIbUtZck1NTjNBdnhDTUQ2OUZaMnRHYl9rcTNmcU5qb0ZlRGlTR0JNa2lnc0NtZl9WV2lsVHBoMTRBdFd0QTFjXzFFQWxWWGNFXzVSYlI1UVJIOE9TWlpKdlpJQXBQdUtublVWZndyQWZhM3JHYjJ1WU81Z2JnUVk2VTlESEpZT1QwTVlIMVJoSUpZaHFnTjJBQlBKOVo1MXNRRF9kWWR5dmE5blktSWNYUlU4VTdicElTdTduaGN3aWhWS1hibEctTFZzeTY4bk9wSUp6VzR0eFRBd3AyaTNyWjdXSS1fNi1rWEFrWGp0WWllT3ktLUREMVpBb1ZqM3VBVHBLTHcwcVRnOUV2LVhSdHhGbjRFdE1MRTgwMkdtTUJJNEpiZw?oc=5",
    "date": "2026-12-16T11:30:35.000Z"
+  },
+  {
+   "id": "gn:إيل موندو إسبانيا توجه رسالة جديدة إلى المغرب عبر زيارة عسكرية إلى سبتة ومليلية المحتلتين",
+   "kind": "press",
+   "lang": "ar",
+   "source": "Attasiaa",
+   "title": "إيل موندو: إسبانيا توجه رسالة جديدة إلى المغرب عبر زيارة عسكرية إلى سبتة ومليلية المحتلتين",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOE1Tek9VU3FkWnpXeURZY096a1FjRkxXQk5EVlA3LUNOZVJEUWw5OWtIZkJZakoxalZMSlRrano2OWNfZTNfSjNhRjZjWVdodU5Kelh2dWhnWmFuY01tWnpodm45cXpkamVKcXp6UGQwdlNkNEVZV2txMG41MWxOLXpqWjlmTk92WFFwZ1I5RFhFN2VLdzAyclFQOVo4bkt2dm1UMzIzZ3BGRXJjZ1NoRU1pWEhHeS11TlhZM3A0U0NHQ2UxRDRaaE5Xbkd6c3daTDAxQ29vNmxGOEZlSloyS21R?oc=5",
+   "date": "2026-12-16T09:24:59.000Z"
   },
   {
    "id": "gn:الشرطة الإسبانية توسع عملياتها ضد المهاجرين بسبتة وتدخل مركز الاستقبال بعد تفكيك المخيمات",
@@ -675,81 +753,6 @@
    "prov": [
     "ciudad_real"
    ]
-  },
-  {
-   "id": "gn:بلاغ إسباني يكشف تفاصيل التمويل الأوروبي لإيواء المهاجرين في سبتة المحتلة",
-   "kind": "press",
-   "lang": "ar",
-   "source": "Attasiaa",
-   "title": "بلاغ إسباني يكشف تفاصيل التمويل الأوروبي لإيواء المهاجرين في سبتة المحتلة",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdm8zR2xqSUM5ZG1fOV9PdUFZNEpjQTZLS01zYXR4Sjl4SnkxczJJVjEzVWlvaGliamROaVBYTUFGZm1BZjRLVkdCbTdMSERMTDRfTzE5NnVydFUzaGFOR0R4d21CQktQNXQyYi1ES3lIODJMVHFjalBpYXFydjJSMHdpNHUxZFJqeWtyQ2t5Y3Z4UklFMGxNVEZySjdOdVVSVnZnQThkWjVyUWtHZmFSdkR3ZVAyT0tqNXJaS2dyU192RkRwbGJPbVRyeDNZcjFQcW9YMEozUkVYVE9GT2J3VmpwUHhodzNYY2R1QlhUa2Z2cERVRGZEbkx6dw?oc=5",
-   "date": "2026-12-14T12:49:14.000Z"
-  },
-  {
-   "id": "gn:jose manuel 23 anos el encofrador de tiktok sobre el millon de viviendas que ha prometido el pp y la regularizacion de i",
-   "kind": "press",
-   "lang": "es",
-   "source": "Información",
-   "title": "José Manuel (23 años), 'El encofrador de TikTok', sobre el millón de viviendas que ha prometido el PP y la regularización de inmigrantes: “¿Dónde c* están los jóvenes con ganas de trabajar?”",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORkxhRm1wTjJ5U1l5UVRQWkR1bzBmd3psYlAyQ0plZTd2U19fSjFnWUU1VEd0NF9JeWpLZVcxQU5iNE44VlAwU1h2YWhmLUlPV2I1Ry1DdWFpYWthTU5CZUFOVzZSaHNJUk5LLXUwUnFYUnR0ZlFTeUpMcVZsd1Nya2h6RDNLMHFiLUlnV2tBdDRBT0JwZXZfQzBPZk8xQ0RuOVdNd1BfbldFc0pCaW5UX3lySTY0NElacEc1U3Y1WW95LVJzcUxvbtIBzgFBVV95cUxOaVFsTmVYNEdzZXpTVWxNTzlrMXNaRzREQmVZbjdKVzVqYV84LUdxSGZQckVUYTE0djVRTTJRc0xjMWRfeENaOWtIV0NUZ0s0RFI0dGlhM08wNVdxeGpjcWxTLThmc3drRzVoQWY3R0RjZ3JVcFlDTXFFLWNlTEk2MDNhNDJfeXA1SG1reFQwdmlfMmlueElkQnBZTENNSjFQeFAtazFERzIyVjctN21Va3JGVTZBckxadEkwaUFXa1V1ZnZFRWlTUUs0ZGMzZw?oc=5",
-   "date": "2026-12-14T12:00:24.000Z"
-  },
-  {
-   "id": "gn:كانوا يقيمون خارج إسبانيا ويتقاضون إعانات البطالة توقيف 49 أجنبيا في هذه المدينة",
-   "kind": "press",
-   "lang": "ar",
-   "source": "إسبانيا بالعربي",
-   "title": "كانوا يقيمون خارج إسبانيا ويتقاضون إعانات البطالة.. توقيف 49 أجنبيا في هذه المدينة",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNdkxYenFtakV1b0gxb185ajNDdGFkT25HNWg5ZzAtZE9BWnZxN3kzejJJNkp0Vy1WTUE3MGhkN3hnSzdWQnI3SG9aVmF2TG12X21OOXp4MEg0Wlc0cUNPLUIxVVAzNWhmVWpqWkVWOW14c1N5bGxPcXNVZVhzd2xIbW5NX09HVjFrT0d3Vk1ORzZRa2tzZ1JyVG02MXV4WDBXN3RCS0oyLWJBUzdySllReGxsV3k3WHdMaGFmVkxMQnNSeUw4ZHRjN0RVZUJLRlE2aEdBdnJWMUlmSnczbkZkOWJOSkU0djBaWVVCejdfcXAwSjJ2clBjTXItMEUwa2J0bTVIbXRoNndtTThaZ3JXOGx4WDBRRVdoaUhfdWVXR1hCaHNjN3Z4QWV4NDNPelQtVXQ0RkRIT0p2OFkxVUdtSDVVUEZBOEE?oc=5",
-   "date": "2026-12-14T11:37:28.000Z"
-  },
-  {
-   "id": "gn:por que fecha va extranjeria plazos por provincia",
-   "kind": "press",
-   "lang": "es",
-   "source": "Infomigrante",
-   "title": "¿Por qué fecha va Extranjería? Plazos por provincia",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IVGhZSWx4bGpkWTktdU52WXJ2RHpveHRIUWFLU2NsMTZPQzRsb3NKdDBHaUd5RjVlcEljcjFjSWFLWWJibjVHUnVaM3RkNFo2d0pyUWZzUDktQVhBRlJvQVVyWQ?oc=5",
-   "date": "2026-12-14T10:37:02.000Z"
-  },
-  {
-   "id": "gn:la policia despliega un operativo en el campamento los rosales para buscar a los inmigrantes ilegales que",
-   "kind": "press",
-   "lang": "es",
-   "source": "La Gaceta de la Iberosfera",
-   "title": "La Policía despliega un operativo en el campamento Los Rosales para buscar a los inmigrantes ilegales que...",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMFFiWU5hNTJFSUs2MFlnZllTWUNNdTctSlByckFsVnRFc3JYY081Um9CQWRDRFB6YTg1Qi1QZThNQTdfRFdvaTBVRjJIYXJKOWRCWmN0OEZHLWVkUjhBWm1KaTJWdmxBUnB1UDNabzdmYk8zSDAycjF6dkNrLUZ5Nm56Y1U0bDhuWU1lVHN1N3F6WVVCWkI1dnFJNFNUZ0tvNTdPTjV6TTA4bFhaMDdpN25NUnFWelBtRmp3c1JNWGRYMU9NVVRmSXZ0aHBYM01wbWNJaUlsV2dmT0w2ZTFMeDRIM3AzTVppbHNkOGkxemdyeS1JMnBmODhOanB3X1RuRlB4dlRxNUZZNDd5MWpJNVh30gGXAkFVX3lxTE1sTFV5SXppYms4TjNSMFNIY0wxcFJMNUE3SUhhV0NtcE1GMVR2TDNoRlhhVkZrNFZTSUJzTUkwdmREUmplLTNJRDIxSmVidGtIMmxObEs2c3pZcnhTck5fdUxUOTZoNE5CdThJeXEwTkE3MV8wdUNudmJYVzFaX0lJSUVkU2pQMjVzMXozYkh3VF8yVG5iUlpwZVdFb081LTJmRGhJREJHblFhS3ZSWmZ4dzViS1p3U3MwU1RHYjJVZlNMZ0NNR0pIeVk0Z2hRcVZGaVlhX2pwYUZCX0JYcE8zQ00tMVQ5akNwTXNMN2FGaUpiSHB4YnZfaVF0SzdDM1FZaFBLVVBPSVBoYktaeTVGblAzc3pZMA?oc=5",
-   "date": "2026-12-14T10:12:58.000Z"
-  },
-  {
-   "id": "gn:desmantelan una red que cobraba hasta 150 euros a inmigrantes ilegales por empadronamientos falsos para",
-   "kind": "press",
-   "lang": "es",
-   "source": "La Gaceta de la Iberosfera",
-   "title": "Desmantelan una red que cobraba hasta 150 euros a inmigrantes ilegales por empadronamientos falsos para...",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWmdpRjNYcEY5VzYtc3lIWDQ5c2dscmR3aGhWei1qcFJEMzQ5U0hZZTM1c2dPUTVrWmlDVVIzUE54MVJhWkVoNWFxLTB4WkVvaUNoNUFITFNUbUNsZWdDT3J2cjE3Und4Y3M2SzlQRXdtOVpneC1CWnd2NzJ1NWpnYzZ6Q3FCZlVwOGtUWlVUSlpHazFSbjAxRGtHRm9KUnotQkQ2UV84ZVZDaGFZMDgzWkF1Q3I1QjhqT09WXy0ydkI4Q25FdkoyNWtBelZNdXVJdnhJS3RsbkZjaTc3QTgyaWNsVGRBcmJFN0pMeVp5c2hMX1FxUFpFdl9feDI4Zmt6V3FJS1dQNHcxMERVZnBB0gGUAkFVX3lxTE5UaHg3bTdocGNtS2dsbG5VQlp4TkJjMFE0b25WdHFDcGwtRmR4ZUN4Zm45MndFa1VXN1pVNy1kQWpuX29JSkxFamdUbWlaNzhJZWh0TEpRTHdEZTc2WWd4M2dPNk1LdkxfdXdzLVBaZ3pGRFhLMVpXN05NS0Y1Y1hfdnBpYzRQSVllV0pveDdKc1ZDT2FNWU1qR21lZEtFUGZEVjhCNy14NExsMFVZakQ5VWdRVy1DZlRrSTM4Y21aODN0aWczQzlVa0c3ZDItVjJITDVXM0EzMmZqMDJ2V0tNZnFQYWVDTzd0Z0lnOW5BenNVMmVlWnFSMVJ3eTJKY3YxSHJGVFVaQmZDa194ZllhOVZ3NQ?oc=5",
-   "date": "2026-12-14T10:09:40.000Z"
-  },
-  {
-   "id": "gn:desmantelan en ciudad real una red de empadronamientos ilegales para inmigrantes irregulares",
-   "kind": "press",
-   "lang": "es",
-   "source": "Andalucía Información",
-   "title": "Desmantelan en Ciudad Real una red de empadronamientos ilegales para inmigrantes irregulares",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa0hHTU4xenZ1eDZCVV8zcHlJWjBUSXYxRXl0eVRCenZRSVFpZEZUdjYwdUlYTG1uRDVFSm51MGpRV0J3RGV0TEtHdEZreDJRR0lWVm4yV05JbEs1aG9NT2ZRdmFXRHNkUzZjRXlwWnZUSE1Gdnk1WVdWQnpjWkVtNDFCQ2dSQUdMZ3A3NjVJODB5MkZKVWt4R1dnWDl3NWhQbDhvYnp6dFJwa2Y5dFhwNHU1Z1o1RWFUa1JhS2d4Y0F6NGdXUWIyOXEyNm0yU0I5RzNDR0NuS2JDaHFPUV9pWG1hWdIB6AFBVV95cUxNczdsZEVvWEhZRWtXUXVKTjRiYlRpODQ2emlsMk53ZlBpcHBVOUdCV0E1ZzNFM2p6UmlfQVdwNkRmeFFUTkQtakVUV05PZU93ZUJCaHBqaVFNRVBmWFJlUXk3Z0dMLVNlZjdfUkZlcklEcXBwVXB1UkNTU21GMkxQTUdRTEo4bmZTRHpvYkYyaVU4OTZQR08xSTNQSTlQVGVIRjRobzhKLUc1a2xxcE5FMjJOSGNHMnN3aGVIcmZ0bmhfNjVUTTNHMmM1NUp6VWowc3gyR21FWktubTV6b2ZLQ2tBUWJoVXQ3?oc=5",
-   "date": "2026-12-14T09:08:05.000Z",
-   "prov": [
-    "ciudad_real"
-   ]
-  },
-  {
-   "id": "gn:las mafias de las citas previas a inmigrantes se extienden de extranjeria al dni la itv hacienda o la",
-   "kind": "press",
-   "lang": "es",
-   "source": "La Gaceta de la Iberosfera",
-   "title": "Las 'mafias de las citas previas' a inmigrantes se extienden de Extranjería al DNI, la ITV, Hacienda o la...",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQVzEyZVJrUjU1TWZSOEY2R2ZzbVJ6Q3FsaEw5bVVqcUZzTHFEaFQ1ZXNSWnFyOWM2LWU5WDJFbnlVcXExVGVkVnljTTNCQ1NwREl2ZWwzd0dPQXhmR1RYVUFZV3N3c1hRWXpOR0o0aXlERmZydnI5WHFiS3UyQjZQT3FaMTRTbHRTbXR1XzZ6eUY1M25oeW1fQmxFMEd5dW1hd0NPZmVQc1ZzOUIzU3RyalltQUxzSkNoYnRpUFpRS3hwclNfbzVPSEplX2U2a294dlYzZXVHLVdPTHQ4WXpQS2pYNGdqVk1IdzFwdy1jc3R5OE1VVEtkTmhxZ2gwbUo0czJHNTlLbV9tQU50b0lwa0NibzZGVFJiYldYMEU0bmVsRWNZR0V3M2tn0gGqAkFVX3lxTFBXMTJlUmtSNTVNZlI4RjZHZnNtUnpDcWxoTDltVWpxRnNMcURoVDVlc1JacXI5YzYtZTlYMkVueVVxcTFUZWRWeWNNM0JDU3BESXZlbDN3R09BeGZHVFhVQVlXc3dzWFFZek5HSjRpeURGZnJ2cjlYcWJLdTJCNlBPcVoxNFNsdFNtdHVfNnp5RjUzbmh5bV9CbEUwR3l1bWF3Q09mZVBzVnM5QjNTdHJqWW1BTHNKQ2hidGlQWlFLeHByU19vNU9ISmVfZTZrb3h2VjNldUctV09MdDhZelBLalg0Z2pWTUh3MXB3LWNzdHk4TVVUS2ROaHFnaDBtSjRzMkc1OUttX21BTnRvSXBrQ2JvNkZUUmJiV1gwRTRuZWxFY1lHRXcza2c?oc=5",
-   "date": "2026-12-14T08:20:40.000Z"
   }
  ]
 }
