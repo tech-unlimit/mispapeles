@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-19T06:10:47.080Z",
+ "updated": "2026-12-19T11:59:32.371Z",
  "items": [
+  {
+   "id": "boe:BOE-A-2026-26630",
+   "kind": "boe",
+   "lang": "es",
+   "source": "BOE",
+   "title": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica la Adenda de modificación y prórroga del Convenio entre la Agencia Estatal de Administración Digital, la Secretaría de Estado de Función Pública, la Secretaría de Estado de Migraciones, y la Secretaría de Estado de Política Territorial, para el uso y soporte de los servicios digitales y servicio telefónico 060 para el cumplimiento de las previsiones del Real Decreto 316/2026, de 14 de abril, relativo al Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26630",
+   "date": "2026-12-19T08:00:00Z"
+  },
+  {
+   "id": "gn:تحولات ترسم مسارات الهجرة بالمغرب",
+   "kind": "press",
+   "lang": "ar",
+   "source": "Hespress",
+   "title": "تحولات ترسم مسارات الهجرة بالمغرب",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOVmg2TGRXcEFYZnhfdC1oRjlCajE0eDFGU3NkX2VKS2hBSS1FSi1IY1drSEFpRTNvY3A5WEVkamlLU1k5aWk3OUVwYUZRQ1VjQ082YmxtcUdHSmFnNXBpY3BWNl9hTlRseXQ1SmZBcy0tRGoyM05Qb0hlLVhOQlJlcnlzaHM5Q2tGbWRtbXkwUm5JdDRNTmpNR0dtbUJjQ296XzFjeDVCbk9CSXhZbnMtSElTY2U2Nk9hYldsOFF5R0N5WTM1ZHFPMXQ2SHpoU0tuLU5SSl80MmpwSW5VcVFPdzUyNjRlMXZwdXVrU0ZXM3Bjci16Zi1fWlJ4TENtNTk3NkR0N2x6cXRFR2xOX1ZVbkwtX2hnTkNZOWhZNW93SldwVl9VRDlhdU5EbGFlM0xXU2ZuUmR3eWQ5RzNO?oc=5",
+   "date": "2026-12-19T07:51:25.000Z"
+  },
   {
    "id": "gn:la regularizacion extraordinaria de inmigrantes sin terminar ante el cambio de gobierno hai incertidume e medo",
    "kind": "press",
@@ -309,6 +327,15 @@
    "title": "Dinamarca avanza en su ley de retorno y Ruanda prevé recibir migrantes en los primeros meses de 2027",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPay14RTdCSHRvLWN4ZGdQS3M4Nl81Z25XWW5HQTYyQlp4RUk2cmlja3g2ZnZVQXREcWxEaE1UM2FWTnV5cjItSlluSEhSeFNFVXQyZ3ZMYWZ5VFJVeTBxM3diT1lGSGsxODkxQlpBaC00bXhBVlFZbXRzd0VOa3ROQXdvc0QzRlNu?oc=5",
    "date": "2026-12-17T18:54:00.000Z"
+  },
+  {
+   "id": "gn:في سبتة تلتقي الهجرة الهجينة و تصفية الحسابات و الابتزاز السياسي ة النالي",
+   "kind": "press",
+   "lang": "ar",
+   "source": "amad.ps",
+   "title": "في سبتة . تلتقي الهجرة الهجينة و تصفية الحسابات و الابتزاز السياسي ة النالي",
+   "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxPTS1XT2YtSFViMHJ0QmFha3lZSFBUQWwzTHBYenBfQWMtTWZJT0habVVydGtmdW9VeV9xaVpCME1BeEJqZzE3UzhHczhMWnpEa21NUjJRVDJQUWsyVjROQ2RKRjFqS2U1WDV0QnZoWDhQY0VFaGZNLUdfLXJmYXlKSXNwWm9seW12Z0cySTVLQzZnbGNfUUcxUTU4eEMzcFkzQ3BmLUFZcHNQXzRKNFY4bWxMTW91bGVzZHBRQTFDc3pIN1dPMTlnU2RVNDFXUnJPMkpFb1Q3d096aDFLdVROZ0RaVTgyVjhOcjVFbXFESjZoZ1JDejItb3VQWUp4N1hZOG44TmIwdDYzakhnRjdjZUdmTUpxVHhGR0p0M0w4VFhka2otZHg3Nmo0c1JJdHdjbU5kbXZkQXBTcjZZbXhGMnVwd292c2dUcFd0dkp6dmk2WVdBeDNUcWk1REJKVkhBQ2sxdDFCdVJfTlNOUUpqVG54Y1pZNlR1X0lDLUJoZzFYODlpYzBnV0ZIaFpEQ0hqRElaYThlREpUNmdYb3hiM1RkdWx4Z205bTdiTDJwQkxqbUtwS2JFZDRKUlF3RWFvbWxBNkdOTzJieVJKelVmMWN6MFMxNWhZY2RWUFdHQWRpcUk4VVhOaWpEVVZtaFlmV1JEeDJBUWFlR1dwOW5wNUtJZWNXVEdEWGRJWldMWDZ1R3IxeTh5WDQzTklXbWpKLVdpbThIZV9Nbmw2RzNWeXQ1VlQ?oc=5",
+   "date": "2026-12-17T18:06:17.000Z"
   },
   {
    "id": "gn:detenido el responsable de una trama por empadronar ilegalmente a 73 inmigrantes por dinero en arges",
@@ -732,33 +759,6 @@
    "prov": [
     "barcelona"
    ]
-  },
-  {
-   "id": "gn:مقتل شاب مغربي برصاص الشرطة يستنفر الأمن والقضاء في إسبانيا",
-   "kind": "press",
-   "lang": "ar",
-   "source": "Hespress",
-   "title": "مقتل شاب مغربي برصاص الشرطة يستنفر الأمن والقضاء في إسبانيا",
-   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOaG1uRGZXVEtoaHZveFhJRXY2c0Q5NmxNT1U0ZFlwQlN5QjNtVzhMb0pVamZqUW9ZLWNPSmJlaEdoN29wcU9aejFhRTNIOFlXNEExdXFHRG5LcElPd2RmNlVDVHIwaU13bUJGUmhNSkx1cHRuU2t1SUtZZEtPemUxOE1PT1hoSVR0Zm8wN3ZDVWEwYUlVWWhsTEpFdk4wV1o1aFFRTnlBcnZkRl9IU0M2cjc1STJwWTBZQzhOd0h3NzVkdVAyZzZfQlhRazM5QWg3OHk1QjB6MzNTNTFfXzktaWxEUm41YkVHYTgtZGJCYlJWUFNrWUdYSkRvX1E0bnZHdklQdlkyVzRsb0M0Ml9jZkZnaFFJd0pQNVhIajVGRXJtOXhJeHpvMGk3eFF4MFBoYUN3SFdVUmV6SVMzZlZ1RDRSMG4tV09rWHkxRGFyUTlzTGl4N0Jj?oc=5",
-   "date": "2026-12-15T16:33:56.000Z"
-  },
-  {
-   "id": "gn:garamendi pregunta a vox si tambien echaran a los futbolistas extranjeros",
-   "kind": "press",
-   "lang": "es",
-   "source": "Diario de Avisos",
-   "title": "Garamendi pregunta a Vox si también echarán a los futbolistas extranjeros",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTUFhRHJ1YzFRZDBSRVE4S2VjZ2xSeHVaWmNlekhST01HU1Nmb1I1d3k0cHVSRWNQeUJmNGNuUFNnLTVDaERFQ2ZsdFo5eVhRMHU3a3VZTHpZVEJDUk1tV3pHMFRqc3N4T0dkeFRLbDFPNmpIMnQxZ0wza0pyTnFTNHFR0gGHAUFVX3lxTE1KN0ZUUi1VQk5LNXM0Mzl2Nk0yWHh6cGE4QWhud0FmaFpoWXhSVDVwWHZvTkNETDY5VjYwQ29xZ0xtTHNrdTRlU05wQzFObHN2UWdGX0x0TllNbklaMHRNQ29pUmVpYmNaYnlVWlBJcHJfN2UxWUhCMldUYjAwWm9meXJTSlZ6WQ?oc=5",
-   "date": "2026-12-15T16:30:56.000Z"
-  },
-  {
-   "id": "gn:desmantelan en portugal una red de explotacion de migrantes con doce policias implicados",
-   "kind": "press",
-   "lang": "es",
-   "source": "La Voz de Galicia",
-   "title": "Desmantelan en Portugal una red de explotación de migrantes con doce policías implicados",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSDVUZGg4YWR1ZWYxaktzMU13LXFtN2xoLWk5VERjUHc3cW1qMjh4aWxpUkozR1pBcnhpcFdDdkNxcEtwZkYzNlE5bjFXWjdSMzc3OEkwd3ZZX3ZMa1hzMW84RW56MEo0QXo5X2lodS1EcWFiV18xT3E0bXY1SFVBNXRzTTV0bW5nZjliaHRDbk1KQ2xuY1RheHQwN3pCclBGTUZuYkc3NnRwczlyWGVzTWg1MjhVcWROZHo2LWdpeHktdWVlWkt5X0YyOXpaV2ZsZUZaU0g3bUVqeUlocXE1YzFPdzR2M0E2Tnd6S1BKQUQ?oc=5",
-   "date": "2026-12-15T16:08:42.000Z"
   }
  ]
 }
