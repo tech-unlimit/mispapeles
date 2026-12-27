@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-27T00:43:21.451Z",
+ "updated": "2026-12-27T07:10:15.909Z",
  "items": [
+  {
+   "id": "gn:la regularizacion de inmigrantes nutre el mercado laboral",
+   "kind": "press",
+   "lang": "es",
+   "source": "Faro de Vigo",
+   "title": "La regularización de inmigrantes nutre el mercado laboral",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHIybkVrSEJ3bFVnM1FIc3pOVTNMUXZBV3V1NUdseG5lVllETkRGaFRERTZ1V3NnZjlvZUFsak1yZGNfQjNjbnJweWxLODNacEIwRTRoWThVcVVvVXlUMjBxXzZ3Nm1XMS15U3cxR0YwekRpaXhDZmxqRnd3eGVNTHY2cHFBWi1ha1RYZWFUQlFKV0RlQk9xTHhzQUpWU002dVJMWTJzeDkzOEFNM3FIZGQtWdIBuAFBVV95cUxNZFdSZGx5dy1uR0hXSTZfSEl6ZEpXQnRYVEZNSzM2cEw1OHJndFBCYnoyNjBJR2ZPMlFTeUhibVVOSlhvMkJDMUN6d0ZHVlMyRU00QVZ1QnpseGw4Yl9RY3B5TGtncm5wb2VmWEJoSks4cHl1WkljLVVqMzJ3aVphM2ViS3ZjeDQ3WW9oVUVFMm1sN3Z2a280M3B6VWt1M1hTYXZYV1Iya3BMR0tPM05wY09BMHp6dm4x?oc=5",
+   "date": "2026-12-27T05:00:42.000Z"
+  },
   {
    "id": "gn:حدودنا في سبتة هل استعار ملك إسبانيا لغة اليمين المتطرف؟ وعن أي حدود يتحدث؟",
    "kind": "press",
@@ -119,6 +128,15 @@
    "date": "2026-12-24T23:31:38.000Z"
   },
   {
+   "id": "gn:ملك إسبانيا يستحضر أحداث سبتة ويدعو إلى حماية حقوق المهاجرين",
+   "kind": "press",
+   "lang": "ar",
+   "source": "https://inews.ma/",
+   "title": "ملك إسبانيا يستحضر أحداث سبتة ويدعو إلى حماية حقوق المهاجرين",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5iMEZwSmlZSmVGdzl1LWpYbHFHMHVQR0RHYzZtOTBlc09RNkFXMGE4U1hwd0xHOE9SeGFJOFF1cks5VVE?oc=5",
+   "date": "2026-12-24T21:49:26.000Z"
+  },
+  {
    "id": "gn:مجلس حقوق الإنسان المغربي يتهم إسبانيا بالاعتداء على مهاجرين في سبتة",
    "kind": "press",
    "lang": "ar",
@@ -135,6 +153,15 @@
    "title": "فيليبي السادس يدق ناقوس الخطر: الانقسام يهدد إسبانيا وكرامة المهاجرين ليست محل مساومة",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14MDdGOERxY1RuVElUeFJkeHctZDVLTmZtdVZmTi1Pc0pDbnlSQXF4b2Q3anZKWXk2dG9ZSDk4dm5DbWtlNkJoWmVfOA?oc=5",
    "date": "2026-12-24T20:57:23.000Z"
+  },
+  {
+   "id": "gn:أزمة سبتة المجلس الوطني لحقوق الإنسان يدعو المغرب وإسبانيا إلى مقاربة جديدة للهجرة",
+   "kind": "press",
+   "lang": "ar",
+   "source": "Le 360 Arabe",
+   "title": "أزمة سبتة: المجلس الوطني لحقوق الإنسان يدعو المغرب وإسبانيا إلى مقاربة جديدة للهجرة",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tbU8zVEZpUXlwSVNLQ2dxbFczVnZsNmJpX0NvZXdZMjByYlNZZi1OTklWdGVsTUp6azhtRUd0Tl9WckNaRU5aVE9wTk8yd3NXUE9yTG80RThVeTlXcUJoTXNVeHBDdThq?oc=5",
+   "date": "2026-12-24T18:48:25.000Z"
   },
   {
    "id": "gn:مستوردون مغاربة يتوجهون إلى إسبانيا لتأمين إمدادات الأغنام مع بداية 2027",
@@ -714,33 +741,6 @@
    "prov": [
     "pontevedra"
    ]
-  },
-  {
-   "id": "gn:los retrasos de extranjeria pueden dejar a los migrantes sin empleo y separar familias advierte un estudio",
-   "kind": "press",
-   "lang": "es",
-   "source": "Infomigrante",
-   "title": "Los retrasos de Extranjería pueden dejar a los migrantes sin empleo y separar familias, advierte un estudio",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ2h6bmZwOWhGZXdFMHZqd2FJMTN0Rk9xWnd0V0QzbXdGMjZCUEt4TTd2MTNHVzRYOU9STmdqbVhRd0VaSm54UEJPZWdvYVExUVVKYkZxN3o2eHpMdkJId0hjUzB3OHMxOHFIN0N1RGtHdXAyaGdYR2ROWVBKR1RnN0JIZS0yYkhNcXpLUjQyaF8yR2c?oc=5",
-   "date": "2026-12-21T06:03:00.000Z"
-  },
-  {
-   "id": "gn:gobierno prorrogo hasta el 30 de enero de 2027 el convenio de gestion de la regularizacion extraordinaria",
-   "kind": "press",
-   "lang": "es",
-   "source": "Infomigrante",
-   "title": "Gobierno prorrogó hasta el 30 de enero de 2027 el convenio de gestión de la regularización extraordinaria",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcUZyUDdIM3dFWjRiS3pWVnJsbEJ4N0lVbFZXakhJRU5hcWNtam1obDYxN2E5YldWRUpxdldEeEtfZ21yUTltU3YwYUtuSUtacHFSYmhVdVB1OUd4QkFzdW1IYlhMLTFMNlZmWENRZXdYa0tudkRFN3VCTmNmOFRHTFFWVGlackU3cmFIbHhER0V2ZU5hMUNyVkJR?oc=5",
-   "date": "2026-12-21T05:39:00.000Z"
-  },
-  {
-   "id": "gn:extranjeros irregulares logran el permiso de residencia por la laxitud administrativa solo pedian extractos bancarios",
-   "kind": "press",
-   "lang": "es",
-   "source": "El Español",
-   "title": "Extranjeros irregulares logran el permiso de residencia por la \"laxitud administrativa\": \"Sólo pedían extractos bancarios\"",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQX1F3LUpVMXdxMTRyaGxSbjZ1RWp2UE81OVZzY1VBRDNNTUlfTnZLWDE0X0s1SlZseEVhYkItSDBSYkVFa0IxQkYyUkd0NHVYTVdWd2M5dVlQaWRFZGI3WDV3a3RINGZtcDRCYkVEY1E5SXV6VlhNWGpLcTAtYUlJZzc0bmpsdThZdGpoTkdwZEo4djk0bkNfTjVtTXBBT1FqVGJodkdPZExieWprR3pCZm5Jb2l0S0JNWjgzV1k1WERTZ1lldjVYU2IzZzYybjVnamxwdXJMUTNaYUdReFJkZ1hoVEJkRGFSQ1ZabXk5XzdnazJwNEI2UmxuWjc4cXR4REVlUDZn0gGGAkFVX3lxTFBfUXctSlUxd3ExNHJobFJuNnVFanZQTzU5VnNjVUFEM01NSV9OdktYMTRfSzVKVmx4RWFiQi1IMFJiRUVrQjFCRjJSR3Q0dVhNV1Z3Yzl1WVBpZEVkYjdYNXdrdEg0Zm1wNEJiRURjUTlJdXpWWE1YaktxMC1hSUlnNzRuamx1OFl0amhOR3BkSjh2OTRuQ19ONW1NcEFPUWpUYmh2R09kTGJ5amtHekJmbklvaXRLQk1aODNXWTVYRFNnWWV2NVhTYjNnNjJuNWdqbHB1ckxRM1phR1F4UmRnWGhUQmREYVJDVlpteTlfN2drMnA0QjZSbG5aNzhxdHhERWVQNmc?oc=5",
-   "date": "2026-12-21T04:00:00.000Z"
   }
  ]
 }
