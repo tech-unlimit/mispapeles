@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-29T17:57:42.030Z",
+ "updated": "2026-12-29T23:33:17.922Z",
  "items": [
+  {
+   "id": "gn:teruel supera las 25 000 personas extranjeras con documentacion de residencia en vigor",
+   "kind": "press",
+   "lang": "es",
+   "source": "Diario de Teruel",
+   "title": "Teruel supera las 25.000 personas extranjeras con documentación de residencia en vigor",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUhBck9WUmw1UnhyLUxlb0NNSkJfZmxwTFVPTFduVzVrRVp6VFBrSXgtQmdVaGVYYmV0T25POVlLbFFfU3VqcURnYXdNUnY5RGhMaUh4NDNHTWxzM1pHSWRkNEpCM0pNZ3NWNDVMeTFoa3JZRVBQN3BQYTNOVHZGLVA3WEVxM05jdjI3Z3F5UjZLVlZmWnpuNkwxQ0RWWHo4TXBPNkJxU0gtU0ZvbEZoSG9wWmhoSUZYc2JPZG9pbw?oc=5",
+   "date": "2026-12-29T20:38:23.000Z",
+   "prov": [
+    "teruel"
+   ]
+  },
   {
    "id": "gn:إسبانيا تبقي على ثلاثة مخيمات للمهاجرين بسبتة المحتلة حتى نهاية فبراير",
    "kind": "press",
@@ -36,6 +48,15 @@
    "title": "منظمة \"كاميناندو فرونتيراس\": 5,735 مهاجراً لقوا حتفهم خلال محاولات الوصول إل إسبانيا في 2026",
    "url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxNSFpOTWNtOVBsV0JiMVdzc2JsY0NNbHJ6QUY2amktOE1tOU9vb2Rxa3I1SUtnMHZsUjc2dk5ScVZaZkpBb01tVFlPblExclFnZTlPVU8wcG8wMEJMTEkyUWJKcE5PSk54cFlfYlk5RTUxa09OQldldHBFNElFNHZ6OHlmU3RLYi11SjJqQ3U5VTBaX0ZPdGE5SVBLYUZuVTlhcHNYMFFWREN2T0U3Wm9TdFpDVWxqZXBQWWVoR0E3LTY1TEFBQmNTVU1mR3V5ZGZkZG1BTzF1LTVPUUk0YVlRTDVNV3RMZGNvWnAtTFd0RFo2RFdnZENvQjFURTZnVWFzWXZTM2NUbHgyYXNGTWJTYkwwSTVOQmJMMzI5VW12aG9YRVZORmhzR3hkMmdpOXVpSDBERWgwOThHWEM1MGJNZlU2SEpSeGk3VncyR2o5R3Z6QUwxMDFGYzJpRDBDcF9nTUlXNHp4Z1hidlRNd0ZZSGZ2dmI5dUx5dm80QnE4MTA0ckxJdDZJazNJWUdqN3RZcUlCTGYzRVhLLWY5UmUyYWsxV1oxWE5Dd0NTREs5V2FjQlBvNUg2NWFUeG0yY240SmdETlFoVFVhRzJGT0V4VUpNd292UFpXZ0ZWLS1ldVdNRTgwZDFTd21fa2hsWktMQVpYSW9WaS13MFVjQ1YtcTBkUmVaX2NrYzlaWU5INl9SdUhKNzZVYVlRRElndzFKYk1XdTZpUV9BX0d1RG8xbnVjdzgwRk11N3VWTU53QTNKUXFyZG5rR0t2bWN1UHkyMnZpeTBiZHB5MDA5eVVYYmUwNEJlbE5tRFgxdlBLck9tZHN6WEdKNVE1U3V1dEhucHc?oc=5",
    "date": "2026-12-29T15:51:23.000Z"
+  },
+  {
+   "id": "gn:وفاة أكثر من 5700 مهاجر أثناء محاولتهم الوصول إلى إسبانيا في 2026",
+   "kind": "press",
+   "lang": "ar",
+   "source": "https://inews.ma/",
+   "title": "وفاة أكثر من 5700 مهاجر أثناء محاولتهم الوصول إلى إسبانيا في 2026",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1FYjNZeWs4dEtmRzRoaE45RUUyel9KLVpfdFMzZ3VWaVpHQlRjVUVlcWRLREE0WFJPQWZPZEJqZ1ZXQWs?oc=5",
+   "date": "2026-12-29T15:07:29.000Z"
   },
   {
    "id": "gn:وفيات محاولات المهاجرين الوصول لإسبانيا تصعد إلى 5700 في عام 2026",
@@ -714,24 +735,6 @@
    "prov": [
     "soria"
    ]
-  },
-  {
-   "id": "gn:castilla la mancha convoco mas de 600 plazas de empleo a las que pueden optar extranjeros residentes en espana",
-   "kind": "press",
-   "lang": "es",
-   "source": "Infomigrante",
-   "title": "Castilla-La Mancha convocó más de 600 plazas de empleo a las que pueden optar extranjeros residentes en España",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd2drUmtGRXRVSG56N1J3U0RBWHZHeGU1cVFCWGJjZGZreTZOLVFDS2NudS1FUzNkQ2lHc090NHFSMkszSzdQa0VxM0RhTTZfRmNvcHV2ZTluSF85U3k1d0IyTUdTT0EtTkw0S3NBRXVzTXN6clBjU0JRVm1NT1hZYXNkN1N0OXEzbjdTUXJsQQ?oc=5",
-   "date": "2026-12-24T06:41:00.000Z"
-  },
-  {
-   "id": "gn:اعتراف صادم على قناة إسبانية مواطن إسباني يقرّ بدهس مهاجر مغربي ويصف المهاجرين بـ المطاط فيديو",
-   "kind": "press",
-   "lang": "ar",
-   "source": "العرائش نيوز - Larachenews",
-   "title": "اعتراف صادم على قناة إسبانية: مواطن إسباني يقرّ بدهس مهاجر مغربي ويصف المهاجرين بـ\"المطاط\" (فيديو)",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yRkVPT29UQm85Rk5GVTdQZC11Y083NmxvSGJzQTkxUlpsU190T0hKSGVyVFFhOW1EbUwxRmVua28xTGZDSF96QzJzMA?oc=5",
-   "date": "2026-12-23T22:27:08.000Z"
   }
  ]
 }
