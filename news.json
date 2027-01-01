@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-01T08:13:38.355Z",
+ "updated": "2027-01-01T16:41:26.005Z",
  "items": [
+  {
+   "id": "gn:لاهاي محكمة تلغي نقل طالب لجوء مغربي إلى إسبانيا وتمهل الوزارة 6 أسابيع",
+   "kind": "press",
+   "lang": "ar",
+   "source": "driouchcity.com",
+   "title": "لاهاي.. محكمة تلغي نقل طالب لجوء مغربي إلى إسبانيا وتمهل الوزارة 6 أسابيع",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxObmg2d0wyZXVTaC1XR1J0enMyM0FadXpZWXAxMTJwdDFHV0E4V05mbWRtQmRnR0FLTVZlR0hpMm02dHRaSWZxZGt3bkw1WkpWSXdxS1FhY1BxS0N2eFdZWkM5cU9ZLXdxTjZYaFQtUEphY0RZOEtkYnNaa3FwREZlSi1taG5TaXJxU0RmcXpxR040SzEzQThnS3BqcU05ZWZKMkJSRjN6S250YUxGR2hTSnM0V3ZoOEgtYkRkUW9pdWJjdnJ4ZXMyQzljeG1fX3JQRXNVRnJIVDJwWFNYUmRFZGZRalJHcUppNktxb0NENk5NZjdjZW5IalZvWk9pakJ0WktUQ1pOdDRuMExseXFMMDhZeWRLSEplWE1JWTNXWEtVQk5sUTRBNGNZLXFKUzk1aVFjNk9pcnpDaXloWk9Z?oc=5",
+   "date": "2027-01-01T16:13:03.000Z"
+  },
+  {
+   "id": "gn:تقرير حقوقي مصرع أزيد من 5 700 مهاجر في طريقهم إلى إسبانيا خلال 2026",
+   "kind": "press",
+   "lang": "ar",
+   "source": "آشكاين",
+   "title": "تقرير حقوقي: مصرع أزيد من 5,700 مهاجر في طريقهم إلى إسبانيا خلال 2026",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aRjhwaVMxNDdPaE4zMmRfVERVX0dKOUZKTV8tMXRSRndMQ0lwTEh2dHp4azZVdzFNLWhUMjdIRkRUTC1ObjRBRkJabVoydw?oc=5",
+   "date": "2027-01-01T16:01:06.000Z"
+  },
+  {
+   "id": "gn:تقرير أوروبي يلاحق الجيش الإسباني باتهامات تعنيف المهاجرين بسبتة",
+   "kind": "press",
+   "lang": "ar",
+   "source": "Hespress",
+   "title": "تقرير أوروبي يلاحق الجيش الإسباني باتهامات تعنيف المهاجرين بسبتة",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNSGFDRWdCODYzT1ZvQkpwXzMzLVFQSWpMbnZIaU5ON05iYmx6ZWJQckluZTRQb2gzV3JzYlhLLW1iWk9xeWdFM21maEpnemFfTHpsUWswMnRDeVVxcE90ZUtZZGtTdmZBaFB5RjVzT043X3NTMkFGa0ZTSE91N1V4REgxWXVobFkwWW9KbG1BZnUtcGlLa3BUNHBqWFlzQU1Vc0x1OXNpTXJRdjdkYVVYcHZFWjQxbFRFMUxxbEd1QjZobVUxZEpRQlotc1BGaTNYTG5tQVRYRmlSYW1BZ0pKS0dtVlJJUUVCZURfd3doaGtJeDZwNnZNUW9TM19IX25JQVRTcEFMZFBqSFo2cjNOZXZVY3NtZVdiQWtBd1UtOHNOdVUxbmZhXzJYMl8tUkc3bXpxQnpxYXJOWFJnTENCUlBrWXJUN1F1aC15VUFjaHFfYUJZR0E?oc=5",
+   "date": "2027-01-01T14:33:48.000Z"
+  },
+  {
+   "id": "gn:asilo denegado y alta en la seguridad social el tsj",
+   "kind": "press",
+   "lang": "es",
+   "source": "Infomigrante",
+   "title": "Asilo denegado y alta en la Seguridad Social: el TSJ",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHIwbFBnTjBOUThqcnRFMU1yb1ViZE5QUHMtbUd2eGRqMllXdGhJYjhRRmRMYzJNS3l3X3c2ZnFFUmtLb3ZDY21WS3M5eTkxUlY2aGpycGFCUER1OVdzc2FlNmtGX29kNTVOUllwVVdLMS1KQkRWSDhhZ1laUDUzanJoUm1lV3JDWEE?oc=5",
+   "date": "2027-01-01T09:48:00.000Z"
+  },
   {
    "id": "gn:el gobierno cierra 2026 ocultando datos de la regularizacion masiva de ilegales las estadisticas de asilo",
    "kind": "press",
@@ -212,6 +248,15 @@
    ]
   },
   {
+   "id": "gn:una tarjeta sanitaria destapa una trama de empadronamientos fraudulentos de inmigrantes en lerida",
+   "kind": "press",
+   "lang": "es",
+   "source": "La Bandera",
+   "title": "Una tarjeta sanitaria destapa una trama de empadronamientos fraudulentos de inmigrantes en Lérida",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZFJyOHBOWC10U0FUVHFwSUdKdEJ3TVI4R29Ha2pIbW9iX2NNZWZNdklrdXMyeHo1cmZhb3o5dEljdV9KZW9UTG1OU29sUnVDeW40SW9PV2hkcW1DVUFIY0RBUlFkQ1NYYkdOMHFMMWxTQzZ2TEE4eG1NMmpVR3NyY2hTRFdtbmZPdlFjTnV4NE9Ia055N0Jqcy1BcXRNeGpteTB6RUFsbW5EREU1MVBYNWdkWTJpZEZfV1pN?oc=5",
+   "date": "2026-12-29T18:33:00.000Z"
+  },
+  {
    "id": "gn:إسبانيا تبقي على ثلاثة مخيمات للمهاجرين بسبتة المحتلة حتى نهاية فبراير",
    "kind": "press",
    "lang": "ar",
@@ -300,6 +345,15 @@
    "title": "إلباييس: 5735 وفاة من بينهم مغاربة في طرق الهجرة نحو إسبانيا خلال 2026",
    "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPWTNrTXJSMWxQRjd6azNrSXoyZmlNc3BDMk95NzlSYm1XV0M0dm5NSldJczNkS1N5N2dYbjNZX2gxaTl2aF9mY05VUGpuSzJSRUF1VGhvSGhTMHZta3h4Y19IT0tpbkNkRDQ1bXIwcjlOVHcyLWIyVlZNTmdaTHB1Y2xJckoyMGxiYkJrUWNyVGZSV2Q2UmRwZ2lIc25IVmZ0NEhjYXdRYjFqVHZlOGRlSXFhOU9jdnRRUEpUU3lvb2MwREhsb0FmbUU2LXdvbk03cVFhb28tNXB3TmRFSGd4ODRnaWxYc29lWl9lLTd4YkRuNnNNNWxWZW42YkNCelJWandoN3YxZlVRbjlxVHlmdl9BcEZ5eHdzVmNrZWJsWklHODVMZTNKU2tEZFE3cFV0TzhOSVcwM1JqQmpqSUpSYURLWEZHVVk?oc=5",
    "date": "2026-12-29T12:43:46.000Z"
+  },
+  {
+   "id": "gn:detenidos el responsable de una inmobiliaria y un abogado por empadronamientos fraudulentos de inmigrantes",
+   "kind": "press",
+   "lang": "es",
+   "source": "La Vanguardia",
+   "title": "Detenidos el responsable de una inmobiliaria y un abogado por empadronamientos fraudulentos de inmigrantes",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcEptZk1KUmFabU1WdGNBVWZZTUNYMkM5WnlFSEJwYkpwY1ZMRll4SmVjbXYwNHRYRkFwVDJSR25GWkdLZGFaR0RpRmZpSW1QeFpSVXlHSzhDcEhBZi1TTTNvUXFWeE96d0pXVm9RNXZRN1M5UkZSMkVKaTExR2g5YTFOaURuMGhnQzBYT3laaFhmRWxNdDkxSzBlZUQ4ZWRpaTJic25SeFRtOEFIUU5VYVdMcWVNZnlvNFJ4ODdYMHhtY2Z3S1Q0cUFfRlNRU0dFTkdwTWdZQzV0N0tIOVNYN1VxUdIB6AFBVV95cUxPbjEzWGRWSWZQb2JsQTVBMkw5bU5ZWF9vQ3B1UWJ3ZmsyeWFDSHJnUENQWVJrYk85UVlfWmViYXN5R0l4MHlmQWs5U1Y0bkZLLS1ZQ3pVcnF6bFFWVGRSRlFDTndyTERhQ0k0T0FjYkNfeEJtWU5jckpkMUlIWVRtWFlDVDBCdFc5VE94eC1FR1Q5dE5VMmYwOGQ1aGREWTJCWDVnNFFsdC1VUXJzNmRya21HLXFxLVZwd09BR2RuSnZoTVBZa3llbnROWUVsQUc4cVNVSjRmVGJsWXBNZDQyZ2pkUG9pM2xp?oc=5",
+   "date": "2026-12-29T12:23:59.000Z"
   },
   {
    "id": "gn:حصاد العام أهم الأحداث المتعلقة بالهجرة في عام 2026",
@@ -669,60 +723,6 @@
    "title": "ملك اسبانيا يتحول إلى مكبر صوت لأطروحات اليمين المتطرف في أحداث سبتة؟",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RY0JScHZqb25NUUZKMk1PRGx5YnBjcVhIaUVRSkFhTXFVOVl5YXJEZzdfc1JIVW1IRnlTUndDcjJGU3lGaUhsRjBIQlgyRUVRR3FScDhaeUxSUEdGaEFpY0lHX0wzdVczNlJsSUxxYjkxa1JzeVA1eA?oc=5",
    "date": "2026-12-26T14:21:58.000Z"
-  },
-  {
-   "id": "gn:إسبانيا تموّل عودة مهاجرين عالقين في المغرب ضمن اتفاق أممي",
-   "kind": "press",
-   "lang": "ar",
-   "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
-   "title": "إسبانيا تموّل عودة مهاجرين عالقين في المغرب ضمن اتفاق أممي",
-   "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxOdjhOMks2OW9DZnhOdlZNLWtadnhfUlFPbnZQdzFPa2FpU0YxUTU5NnlneTFsQTV4MlZZVkJ5a0J0Y3dKZ04tUGlsdlNDMTlJTTgxN3IyV3A1WTFXZl9vbFlmT1NCNDBxeG5uR04yT0VOTGJtdTN5M0F3Q2tkbU9aM3hrRTU4a1hZV0hoTVhkZDkzOXhzNzF1dmYtMHJ4a1o1azVSRzIyMjFSRzdZNkNHRW1oZEFaXzBmaXBQOEVkb2Utb09wMGg5WGZZMDluVzNMaFAxUW1pSjRWYkU5NFpTSEV3d0s5NFUzWTdKbVh5WUstS2dQMU1hR0VaVDFWSG9OZDJld3hFLXhpOG55U1Bzc2YxNUIyQTRfLWdOeXVJZnF0Tnh1VjN4RGNfenkxa0ZzQ2FxY2pOTG1GQ2tUOTItMXpud0hnMFE4VkZ5OVBibzVQWWtVR2R3UXMwRUlia1hGRm5PdTNHcUhyUGVtMVFYU3dTVnYxWmdYQnBsYjdpcDZSQWMzU3VRNkZRajRsSk1HWUdPQ1BCQWYzZ0FwcDlLVzlpc2dUWmliRDlpeFh3bmp0WTczY200eWo2R2FhYkM5QjNYdWpPUjdPZGpzOWdJRWtLTnRrX29WbXg2QVVjUWVSVWtjZ0l6aWkzVFBfY1JlTjgxQUlhUnZSNmJKcWI3TmlWYXkxLUt4ZW9wb3RraG4xTkNudWNka0J5VFN2YWJ2Q2prVFBtYjdUUTlRNVdwelNGZk4wQ2RNV0hPNWdDYXpxdDM2QjdZdl9OeEVDaW1ha0NSbF8ybXF2UDhwMEFNcVZKX3FlM3VlRzUyNmhDb3k2TDhKSUJoMFBURdIBgAVBVV95cUxQQXpIWFV5Z2dxLTkwUXpvb3Z6S0p0cnRmcTFQSDZoYmF5dmJ6NEVBOFhLektDT0ZucXRiamxkYi1SemdKT0lxS3o3VzFXSFFPc0ZVazNaOFgtaHc2SmVuelJ1OTJHVlBqLTdJd1RGZGFVZnJlZXJrdU82MmZEb2JUNzZoWVUydlF2d3JMbG15UjVXeUVJeXNVZXYwaXpNd29UOVVJVnZ4cHdfWkdpOTVSaWNOWmx5UFdZc2h1d29SVWlyRFFpYjJPRDJ4QU5kYXNZNEVERVo4QVU1MkVVSXNWYW9uc0c0ektmTUlXOU5SQUVRSmlDRHo0R0JWTC1PQXdRRXEtVWpVRGVydFVDQUNVbGZHT2MyZVpYQlhxTGg4dU9EYlNfa1Y4UHlTS01LcEdTOUVQQ3BIMzdtd3AxSTRfM19PTEFuSURreDloT0hmU2g3amYtRjZwQkJNSW1UNm5yRWtYSkJNYW1fOEVsWm9ucnozMF9udE80NVVFMUVoZEtOM0NXcTF6VWV2WVJTYmtkaUc0RHlHNGhFMTQ0VjlQM2ltUGhWSHFxd2otYVVpZkdPdzlSV01sY3Q1YUVuVEZWMktEVndwZ21CMFgzc2pJOFhzcjY0YzlNUlpqZFNuYmk4WFQyWnZ4TER6VGR0NFV6bi03ckhpWVdMQlVxZWRBVVRJc2xTekFXN1Y3LWIzb3FYRGgxeDZ5MHdtck1VS1V3R0ZON1QwWTJJcUtLcVVNUmRLRVpfb3NnVGFFc0k5Ynd1TzFqSVREbjBXLUN4ZldxdEZsbVkzcnFNSkhzQlk2OTZKeHU3MTVTUERuS2FlZy1PQVl0ZGRPc0hrcHQtamRk?oc=5",
-   "date": "2026-12-26T12:43:45.000Z"
-  },
-  {
-   "id": "gn:إسبانيا تسعى لتسريع إعادة مهاجرين ما زالوا في سبتة",
-   "kind": "press",
-   "lang": "ar",
-   "source": "الشرق الأوسط",
-   "title": "إسبانيا تسعى لتسريع إعادة مهاجرين ما زالوا في سبتة",
-   "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxPaFYyekd6YzZkNXZaR1p6QVN4RnFMQzNnSzdlY3hKV2ZPRXBGX0hYanU5b2tRaGlDQVhjWldUdWVXS2p6ZllFeWNiQVJkZGJ3UlFaTTJIMXQxWVJEOVJIcnZqTTdwZmplY0F3bjZkYTlWY1N5RE9pYjRiS3dKNGdBWncxMm9zb3g5T3M3S3ppZnJjSm9IaVN5V0lpOWVLSXdkVE1Yakg0ZDZPQi04Nl9fbmtLQ192eWdrbTlka0FOeF9XZnF0NTRudkl4VWVpZVI5YlRSdWh2aS1OY0VIN0twU3ZDbGpQS244OWpFYnA3RlUxOEJ4MndaczdtcUIyUThNa2NsRy15dW8wZjBneHRLSU96R3V5emV0VDVGVmtfS2V1OFFBelNjSjJRbWpYdzQ1bUN6VTBHZ1pEbFZLUU1jSnRHeWRxdnNnT0hoQ2pmcmxOQjJ0dnlfcFJLb0g2ajlSem05QnA0TkVmSjFFbHBYM0tuQW9sbzd6RkJtX0RiY3RCQ2EwQW5LaDZ4TWwyRnNTTzBDNFZITTdkZXJCWHhaMUpGeWc2eHV4Y0Z1MktybEZUaUM2Y0dpQUwya3ZpNURSUmE0Unc0dnNpajJJMWF3WW0tcEg3cUJDXzE1cGVxMWhhT2NnN3l6VjZkX0E0OTRkejV4RnRsZzVEX21BeGphcGZPSFE1MngtTjljZmNOVkhTT1NEdHRlSnA0amhOamxfcUVOQXg5Rk40c2NTWlBBRFk4eVZ1RUZsakNnZ1hUOUZVM3Q4R1lOV0JkSTljS05rYlZRSTMtanU?oc=5",
-   "date": "2026-12-26T11:39:00.000Z"
-  },
-  {
-   "id": "gn:إسبانيا ستفلس إذا طردت جميع المهاجرين ناشطة من تطوان تثير النقاش بتصريحات لصحيفة إسبانية",
-   "kind": "press",
-   "lang": "ar",
-   "source": "Akhbarona",
-   "title": "\"إسبانيا ستفلس إذا طردت جميع المهاجرين\".. ناشطة من تطوان تثير النقاش بتصريحات لصحيفة إسبانية",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fWDBWd0pydllWcld1bGp1WlBkOVRYeHRQbWNjVUZEN2lPYVR4UHhZdWhpaGdqak11bVBPeXNGVGdfd2xpV2pZQXI1VmpwcmxKcC1UVS1SUQ?oc=5",
-   "date": "2026-12-26T11:12:00.000Z"
-  },
-  {
-   "id": "gn:en riesgo la sanidad universal en espana vox propone limitar el acceso de los migrantes a la atencion sanitaria",
-   "kind": "press",
-   "lang": "es",
-   "source": "Infomigrante",
-   "title": "¿En riesgo la sanidad universal en España? Vox propone limitar el acceso de los migrantes a la atención sanitaria",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUURFdFR3ZEhsX0tkanpGRlhCdU8xa3pETWZzZGNpUnU3NE1vVm5nQXZMLW9FN1JOVmxSYTZZbWNyNmZyQUFsckFWX3Q2a05xa1BiTGMzeE1zbGZGTjFHQ2huTW1wX1lNT1dPVndRNk1qdUNFQ3VhdGNYSU9zY0hoY2xhYmNzVm04OTNWWVZFN01SeTBPS25R?oc=5",
-   "date": "2026-12-26T08:32:00.000Z"
-  },
-  {
-   "id": "gn:inmigracion sin rechazo",
-   "kind": "press",
-   "lang": "es",
-   "source": "Diari ARA",
-   "title": "Inmigración sin rechazo",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93XzhLSXFSMVc0LU9uZEFMM2xtbzQ1SWhsSEs1Q2FmR2ZUUFBvUDlWcXRCMzFjN3IyTS1xdzNDR0p5YXM3MVJrcmJ1ZWttY2lKdnJEOTl2NVZPWVhDQXp6S2NRYVN3NUhPSjhaLTRhRm5CZUphTUhPVGQySGhyUQ?oc=5",
-   "date": "2026-12-26T07:06:11.000Z"
-  },
-  {
-   "id": "gn:feijoo y abascal cada vez mas cerca coinciden en arraigo menas y burka pero chocan en inmigracion legal ue y clima",
-   "kind": "press",
-   "lang": "es",
-   "source": "El Español",
-   "title": "Feijóo y Abascal, cada vez más cerca: coinciden en \"arraigo\", menas y burka, pero chocan en inmigración legal, UE y clima",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdzFhRzFVWkVHSVRwZUdNdmJtSWdOMzZGT1lXakJuSWZ0cDBfQnRReFBjT21IdGhmd1pId1RoamVvQmRQeWx1YW8xdDhwNEMyMWhQTzNjU1BwSGRnczk4UUhoelFaMVp4eWVqdURreWNiY2lxR1ZzMU1sY21Ea0FzUVI4ZFpBZFExSUY4YW8xY3FJcFpkYlpaM1lWMXZ6TWtGV2FGZ3VmTFYxUzM4a3FYZ0RPaHA5TlAxSkxMQ2gxYWdxQjQyZi1rMXVoRXNFVDd1b09nc2ZsaVZjU1NFRTZoMkZ6U0RQT1BaUjBzNldOYjk5d9IB9wFBVV95cUxNaW40Mnl1dy0wajYzVlQzSVR3aFhnWG1zODV4NnN1ZHdpZmR0cjJqQS0tNl9MOHY0ZmJTRTFTT1R5M3l4ZjExd240WG84Tk01ekc5WUlCeUhVMHFmRFI5UDByY3JXNExzeXU3SjNvX1hERTJmdFFLbXdYX0lRR1BqWDhUcHU2bDhkblg3azNBZnFuSkhVSFpIVExKRzJtV0Rxck1Oa2JVZDhjb1k5bnBsalhqQzVGQ1RfdFYxSWtIZjVWMEZDbmotRnVpdUZFVk9vWnlWckxVWGpYSWstMDREWFZyeTlzbHJsVEtxTlc1SnMyQ3VfenhJ?oc=5",
-   "date": "2026-12-26T04:00:00.000Z"
   }
  ]
 }
